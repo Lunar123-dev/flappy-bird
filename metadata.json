@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Studio",
+  "description": "Game Flappy Bird cho phép thay đổi hình ảnh chim và vật cản từ thư viện ảnh của máy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
